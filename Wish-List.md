@@ -10,9 +10,6 @@ List of features & work which would be great to implement into Integral. If you'
 * Toast notifications are dismissible
 * Admin - Ability View & undelete soft-deleted items
 * Settings validation - Ability to validate particular settings i.e. Has to be an integer above 0 or has to be a published page
-* Activity Tracking - Display recent site activity in dashboard
-* Activity Tracking - Display recent user activity on profile
-* Activity Tracking - Display recent Object activity within an object dashboard, i.e. for posts dashboard would be all blogging activity
 * Users - Ability to see & set user status, i.e. a user has been invited but not yet signed up, or a user has been deactivated
 * Users - Ability to resend invite
 * Users - Users can resent their own password and/or managers can resent user passwords
@@ -42,7 +39,6 @@ List of features & work which would be great to implement into Integral. If you'
 * Editor - Reduce pre-compilation time by only compiling what is needed
 * Move list models into subfolder
 * Tidy up implementation and create full specs for ListRenderer & ListItemRenderer
-* Feature specs for all controller actions at the minimum checking for 200 status
 * Add specs for frontend controllers
 * Tidy up configuration implementation
 * Raise coverage too 99%+
