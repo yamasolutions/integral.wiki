@@ -7,26 +7,30 @@ List of features & work which would be great to implement into Integral. If you'
 
 ## Backend
 
-* Toast notifications are dismissible
+* Toast notifications are dismissible & do not block main header
 * Admin - Ability View & undelete soft-deleted items
 * Settings validation - Ability to validate particular settings i.e. Has to be an integer above 0 or has to be a published page
-* Users - Ability to see & set user status, i.e. a user has been invited but not yet signed up, or a user has been deactivated
 * Users - Ability to resend invite
-* Users - Users can resent their own password and/or managers can resent user passwords
+* Users - Users can reset their own password and/or managers can resent user passwords
 * Active User listing (x users online, user was online 5 days ago..)
-* Commenting - Ability to comment on records & activities
+* Commenting
+  - Comment on records & activities
+  - Tag users in comments who will then receive a notification
 * Liking - Ability to like activities & comments
-* User Notifications (email & in-app) - Receive a notification when someone comments on your activity or (in future) when someone mentions you
+* User Notifications improvements
+  - Email
+  - Push notifications
 * Messaging - Users can message other users
 * UI - Styling should be improved to better represent designs
 * UI - Font awesome icons should be replaced with the thinner icons from design
-* UI - Navigation should be at least partially visible on medium/large screens at all times
+* UI - Grids should work with mobile
 * Improved image management (Direct to AWS, file naming, multiple uploads)
 * Fallback initial avatars - https://github.com/loopj/initials-avatar
-* Editor - Twitter & Instagram embeds
-* Editor - Improve image management - Better UI with images linked to Integral Images
-* Editor - Handle Integral Widgets
-* Editor - Grid management
+* Editor
+  - Block editor
+  - WYSIWYG - Improve image management - Better UI with images linked to Integral Images
+  - WYSIWYG - Management of adding & removing Integral Widgets
+  - WYSIWYG - Grid management
 
 ## Performance
 
@@ -47,4 +51,5 @@ List of features & work which would be great to implement into Integral. If you'
 ## Misc
 
 * Minimise steps for installation - Generator should add the seeds and routes, should also automatically pull in and setup database
-* Don't see something you think should be on the wish list? Get in touch, or even better - create a PR!
+
+**_*Don't see something you think should be on the wish list? Get in touch, or even better - create a PR!*_**
